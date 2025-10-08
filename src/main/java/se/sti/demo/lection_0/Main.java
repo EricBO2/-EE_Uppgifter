@@ -1,8 +1,4 @@
-package se.sti.demo;
-
-import org.w3c.dom.ls.LSOutput;
-import se.sti.demo.ianimal.IAnimal;
-import se.sti.demo.ianimal.IReptile;
+package se.sti.demo.lection_0;
 
 import java.util.List;
 
@@ -16,8 +12,8 @@ public class Main {
 
 
 
-        MyRecod mr= new MyRecod("eric",24);
-        mr.age();
+        //MyRecod mr= new MyRecod("eric",24);
+        //mr.age();
         //Enhanced switch sats finns inte i SDK8
         int day = 3;
         String result = switch (day) {
